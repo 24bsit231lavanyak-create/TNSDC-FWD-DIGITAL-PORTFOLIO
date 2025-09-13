@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Online Voting System</title>
+  <style>
+    /* --- CSS Styling (Skills Used: CSS) --- */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      background: #fff;
+      padding: 30px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .info-box {
+      background-color: #e8f0fe;
+      padding: 15px;
+      border-left: 5px solid #4285f4;
+      margin-bottom: 20px;
+      border-radius: 5px;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    #confirmationMessage {
+      margin-top: 20px;
+      font-size: 18px;
+      color: green;
+      text-align: center;
+    }
+
+    .skills {
+      margin-top: 30px;
+      background: #f8f9fa;
+      padding: 15px;
+      border-radius: 5px;
+    }
+
+    .skills ul {
+      list-style-type: square;
+      margin-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Secure Online Voting System</h1>
+
+    <!-- User Info -->
+    <div class="info-box">
+      <p><strong>Name:</strong> Lavanya K</p>
+      <p><strong>Email ID:</strong> 24bsit231lavanyak@skacas.ac.in</p>
+    </div>
+
+    <!-- Voting Form -->
+    <form id="voteForm">
+      <h2>Select Your Candidate</h2>
+      <label><input type="radio" name="candidate" value="Candidate A"> Candidate A</label>
+      <label><input type="radio" name="candidate" value="Candidate B"> Candidate B</label>
+      <label><input type="radio" name="candidate" value="Candidate C"> Candidate C</label>
+
+      <br>
+      <button type="submit">Submit Vote</button>
+    </form>
+
+    <!-- Confirmation Message -->
+    <div id="confirmationMessage"></div>
+
+    <!-- Skills Used -->
+    <div class="skills">
+      <h2>Skills Implemented</h2>
+      <ul>
+        <li><strong>HTML:</strong> Structure of the page, form elements, labels, and headings.</li>
+        <li><strong>CSS:</strong> Styling, layout, colors, fonts, and responsiveness.</li>
+        <li><strong>JavaScript:</strong> Form validation, vote handling, user interaction.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- JavaScript Logic -->
+  <script>
+    // --- JavaScript (Skills Used: JavaScript) ---
+    document.getElementById("voteForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const selected = document.querySelector('input[name="candidate"]:checked');
+      const messageBox = document.getElementById("confirmationMessage");
+
+      if (selected) {
+        messageBox.style.color = "green";
+        messageBox.innerText = `Thank you, Lavanya K! Your vote for "${selected.value}" has been securely submitted.`;
+      } else {
+        messageBox.style.color = "red";
+        messageBox.innerText = "⚠️ Please select a candidate before submitting your vote.";
+      }
+    });
+  </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
